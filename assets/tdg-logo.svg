@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" role="img" aria-label="TDG Together Dream Grow">
+<rect width="520" height="160" rx="18" fill="#fff"/>
+<g transform="translate(18 18)">
+<circle cx="42" cy="20" r="13" fill="#1f6fb2"/><path d="M20 91 Q20 52 42 48 Q64 52 64 91Z" fill="#1f6fb2"/>
+<circle cx="91" cy="14" r="13" fill="#2e9b68"/><path d="M69 91 Q69 46 91 42 Q113 46 113 91Z" fill="#2e9b68"/>
+<circle cx="140" cy="20" r="13" fill="#c79a35"/><path d="M118 91 Q118 52 140 48 Q162 52 162 91Z" fill="#c79a35"/>
+<path d="M15 96 Q91 119 167 96" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="205" y="82" font-family="Arial,sans-serif" font-size="57" font-weight="800" fill="#1e5f99">T</text>
+<text x="247" y="82" font-family="Arial,sans-serif" font-size="57" font-weight="800" fill="#2e9b68">D</text>
+<text x="292" y="82" font-family="Arial,sans-serif" font-size="57" font-weight="800" fill="#c79a35">G</text>
+<text x="207" y="111" font-family="Arial,sans-serif" font-size="13" letter-spacing="2.2" fill="#536579">TOGETHER • DREAM • GROW</text>
+</svg>
